@@ -1,4 +1,3 @@
-# Home 
 
 ## Youtube Tutorial
 1. CodingEntrepreneurs. (2021, August 15). Try Django 3.2 - Python Web Development Tutorial Series [Video]. YouTube. <br>https://www.youtube.com/playlist?list=PLEsfXFp6DpzRMby_cSoWTFw8zaMdTEXgL
